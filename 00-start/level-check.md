@@ -45,7 +45,7 @@
 
 ---
 
-<details>
+<details markdown="1">
 <summary>Ответы</summary>
 
 1. works  2. Do  3. am watching  4. went  5. been  6. will stay  7. more interesting  8. was written  9. getting  10. had known

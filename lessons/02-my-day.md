@@ -54,10 +54,11 @@ I **know** (не *I'm knowing*).
 - [ ] Сделала упражнения
 - [ ] Написала текст
 
-<details>
+<details markdown="1">
 <summary>Ответы</summary>
 
 **A.** 1. drink 2. is raining 3. takes … is walking 4. don't understand 5. are … doing
+
 **B.** 1. quarter past eight 2. half past ten 3. quarter to seven
 
 </details>

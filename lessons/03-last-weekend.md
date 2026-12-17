@@ -52,10 +52,11 @@
 - [ ] Сделала упражнения
 - [ ] Записала голос / написала текст
 
-<details>
+<details markdown="1">
 <summary>Ответы</summary>
 
 **A.** 1. went 2. watched 3. didn't buy 4. Did … see 5. was
+
 **B.** 1. Where did you go? 2. How long did you stay there? 3. What did you eat?
 
 </details>

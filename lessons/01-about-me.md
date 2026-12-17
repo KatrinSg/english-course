@@ -63,11 +63,13 @@
 - [ ] Сделала упражнения
 - [ ] Записала голос
 
-<details>
+<details markdown="1">
 <summary>Ответы</summary>
 
 **A.** 1. am 2. is 3. Are 4. are
+
 **B.** 1. lives 2. don't eat 3. Does … work 4. like
+
 **C.** 1. I usually go to the gym in the evening. 2. My sister doesn't work, she studies. 3. What do you do in your free time?
 
 </details>
