@@ -34,16 +34,16 @@ I **know** (не *I'm knowing*).
 ## 3. Упражнения
 
 **A. Simple или Continuous?**
-1. I ___ (drink) coffee every morning.
-2. Look! It ___ (rain).
-3. She usually ___ (take) the bus, but today she ___ (walk).
-4. I ___ (not / understand) this word.
-5. What ___ you ___ (do) right now?
+1. I \_\_\_ (drink) coffee every morning.
+2. Look! It \_\_\_ (rain).
+3. She usually \_\_\_ (take) the bus, but today she \_\_\_ (walk).
+4. I \_\_\_ (not / understand) this word.
+5. What \_\_\_ you \_\_\_ (do) right now?
 
 **B. Время по-английски**
-1. 8:15 → ___
-2. 10:30 → ___
-3. 6:45 → ___
+1. 8:15 → \_\_\_
+2. 10:30 → \_\_\_
+3. 6:45 → \_\_\_
 
 ## 4. Говорение / письмо
 

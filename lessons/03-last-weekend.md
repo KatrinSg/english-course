@@ -29,16 +29,16 @@
 ## 3. Упражнения
 
 **A. Поставьте глагол в Past Simple**
-1. We ___ (go) to the seaside last summer.
-2. I ___ (watch) a great film yesterday.
-3. She ___ (not / buy) anything.
-4. ___ you ___ (see) Anna last week?
-5. The weather ___ (be) terrible.
+1. We \_\_\_ (go) to the seaside last summer.
+2. I \_\_\_ (watch) a great film yesterday.
+3. She \_\_\_ (not / buy) anything.
+4. \_\_\_ you \_\_\_ (see) Anna last week?
+5. The weather \_\_\_ (be) terrible.
 
 **B. Задайте вопрос к выделенному**
-1. I went to **Saint Petersburg**. → Where ___?
-2. We stayed there **for three days**. → How long ___?
-3. I ate **pizza**. → What ___?
+1. I went to **Saint Petersburg**. → Where \_\_\_?
+2. We stayed there **for three days**. → How long \_\_\_?
+3. I ate **pizza**. → What \_\_\_?
 
 ## 4. Говорение / письмо
 

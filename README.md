@@ -29,7 +29,7 @@ resources.md     — полезные ресурсы
 | 2 | [My day](lessons/02-my-day.md) | Present Simple vs Continuous | Распорядок дня, время |
 | 3 | [Last weekend](lessons/03-last-weekend.md) | Past Simple | Выходные, путешествия |
 
-Новые уроки добавляются по шаблону [lessons/_template.md](lessons/_template.md).
+Новые уроки добавляются по шаблону [lessons/template.md](lessons/template.md).
 
 ## Формат занятия (≈40 минут)
 

@@ -4,16 +4,16 @@
 
 ## Часть 1. Грамматика
 
-1. She ___ (work) in an office.
-2. ___ you like coffee?
-3. I ___ (watch) TV right now.
-4. Yesterday we ___ (go) to the cinema.
-5. I have never ___ (be) to London.
-6. If it rains tomorrow, we ___ (stay) at home.
-7. This book is ___ (interesting) than that one.
-8. The letter ___ (write) by my sister last week.
-9. I'm used to ___ (get) up early.
-10. If I ___ (know) about the meeting, I would have come.
+1. She \_\_\_ (work) in an office.
+2. \_\_\_ you like coffee?
+3. I \_\_\_ (watch) TV right now.
+4. Yesterday we \_\_\_ (go) to the cinema.
+5. I have never \_\_\_ (be) to London.
+6. If it rains tomorrow, we \_\_\_ (stay) at home.
+7. This book is \_\_\_ (interesting) than that one.
+8. The letter \_\_\_ (write) by my sister last week.
+9. I'm used to \_\_\_ (get) up early.
+10. If I \_\_\_ (know) about the meeting, I would have come.
 
 ## Часть 2. Самооценка
 

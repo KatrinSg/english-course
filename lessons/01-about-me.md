@@ -32,16 +32,16 @@
 ## 3. Упражнения
 
 **A. Вставьте am / is / are**
-1. I ___ 30 years old.
-2. My brother ___ a doctor.
-3. ___ your parents at home?
-4. We ___ not ready.
+1. I \_\_\_ 30 years old.
+2. My brother \_\_\_ a doctor.
+3. \_\_\_ your parents at home?
+4. We \_\_\_ not ready.
 
 **B. Поставьте глагол в Present Simple**
-1. She ___ (live) in London.
-2. I ___ (not / eat) meat.
-3. ___ he ___ (work) on Saturdays?
-4. My friends ___ (like) hiking.
+1. She \_\_\_ (live) in London.
+2. I \_\_\_ (not / eat) meat.
+3. \_\_\_ he \_\_\_ (work) on Saturdays?
+4. My friends \_\_\_ (like) hiking.
 
 **C. Переведите**
 1. Я обычно хожу в спортзал по вечерам.
